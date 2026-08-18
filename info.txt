@@ -1,0 +1,19 @@
+Streamlit - frontend
+Ollama - LLM Provider
+MongoDB - Store Past Conversations
+Docker - Depoyment
+EC2- APPLication Host
+
+
+Features
+User-Friendly interface
+Configuartiono LLM
+Store Past Converstaions
+Local / Private Server
+
+
+env_template
+MONGO_DB_URL="mongodb://localhost:27017/"
+MONGO_DB_NAME="Chat_app"
+OLLAMA_URL="httpjdbcuvcuev"
+OLLAMA_MODELS="gemma2.2b,llama3:latest"
